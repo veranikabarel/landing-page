@@ -19,10 +19,10 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/mdx": "^8.2.0",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/dm-sans": "^5.3.1",
     "@fontsource/bebas-neue": "^5.3.1",
-    "astro": "^7.4.14",
+    "astro": "^7.5.2",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
